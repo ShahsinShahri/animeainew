@@ -1,0 +1,36 @@
+body {
+  background: linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+  color: white;
+  font-family: Arial;
+}
+
+.main-card {
+  background: rgba(18, 0, 43, 0.6);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+  margin-top: 50px;
+  box-shadow: 0 0 40px rgba(255, 0, 255, 0.3);
+}
+
+.img-preview {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.video-preview {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 10px;
+}
+
+.progress-bar {
+  width: 0%;
+  transition: 0.3s;
+}
